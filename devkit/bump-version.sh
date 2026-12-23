@@ -82,7 +82,7 @@ Package: wiki.qaq.trollfools
 Name: TrollFools
 Version: $VERSION-$new_build_number
 Section: Applications
-Depends: firmware (>= 14.0)
+Depends: firmware (>= 15.0)
 Architecture: iphoneos-arm
 Author: Lessica <82flex@gmail.com>
 Maintainer: Lessica <82flex@gmail.com>
